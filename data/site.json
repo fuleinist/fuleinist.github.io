@@ -1,21 +1,21 @@
 {
   "login": "fuleinist",
-  "generatedAt": "2026-12-09T16:47:14.443Z",
+  "generatedAt": "2026-12-10T18:14:31.538Z",
   "profile": {
     "name": "Chris Chen",
     "bio": "Full Stack Web Developer",
     "location": "Sydney",
     "blog": "",
-    "publicRepos": 392,
+    "publicRepos": 393,
     "followers": 30,
     "following": 21,
     "createdAt": "2011-10-31T23:22:31Z"
   },
   "stats": {
-    "ownRepos": 177,
-    "totalStars": 38,
-    "totalForks": 6,
-    "contributions": 2254
+    "ownRepos": 178,
+    "totalStars": 39,
+    "totalForks": 7,
+    "contributions": 2257
   },
   "languages": [
     {
@@ -24,7 +24,7 @@
     },
     {
       "name": "Python",
-      "count": 43
+      "count": 44
     },
     {
       "name": "JavaScript",
@@ -104,6 +104,24 @@
       "topics": []
     },
     {
+      "name": "piano-simulator",
+      "description": "Three.js 88-key piano visualizer: MIDI playback, flowing note bars, and animated pianist hands for practice and video recording.",
+      "language": "JavaScript",
+      "stars": 1,
+      "forks": 0,
+      "pushedAt": "2026-12-06T10:04:48Z",
+      "url": "https://github.com/fuleinist/piano-simulator",
+      "homepage": "",
+      "topics": [
+        "midi",
+        "piano",
+        "threejs",
+        "tonejs",
+        "visualizer",
+        "webgl"
+      ]
+    },
+    {
       "name": "meta-skills",
       "description": "",
       "language": "JavaScript",
@@ -168,28 +186,12 @@
       "url": "https://github.com/fuleinist/ai-workflow-builder",
       "homepage": "",
       "topics": []
-    },
-    {
-      "name": "local-rag-bridge",
-      "description": "Unified API layer connecting local LLMs (Ollama, llama.cpp, vLLM) to existing RAG pipelines with plug-and-play embedding support.",
-      "language": "Python",
-      "stars": 1,
-      "forks": 0,
-      "pushedAt": "2026-07-10T18:10:59Z",
-      "url": "https://github.com/fuleinist/local-rag-bridge",
-      "homepage": "",
-      "topics": []
     }
   ],
   "contributions": {
-    "total": 2254,
+    "total": 2257,
     "weeks": [
       [
-        {
-          "date": "2025-12-09",
-          "count": 0,
-          "weekday": 2
-        },
         {
           "date": "2025-12-10",
           "count": 0,
@@ -1546,7 +1548,7 @@
       [
         {
           "date": "2026-08-23",
-          "count": 4,
+          "count": 3,
           "weekday": 0
         },
         {
@@ -2116,8 +2118,13 @@
         },
         {
           "date": "2026-12-09",
-          "count": 10,
+          "count": 11,
           "weekday": 3
+        },
+        {
+          "date": "2026-12-10",
+          "count": 3,
+          "weekday": 4
         }
       ]
     ]
